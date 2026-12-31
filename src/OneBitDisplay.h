@@ -68,6 +68,8 @@ enum {
     OBD_CHIP_COUNT
 };
 
+#ifndef __BB_FONT_SIZES__
+#define __BB_FONT_SIZES__
 // 5 possible font sizes: 8x8, 16x32, 6x8, 12x16 (stretched from 6x8 with smoothing), 16x16 (stretched from 8x8)
 enum {
    FONT_6x8 = 0,
@@ -77,6 +79,8 @@ enum {
    FONT_16x32,
    FONT_COUNT
 };
+#endif // __BB_FONT_SIZES__
+
 
 // For backwards compatibility, keep the old names valid
 #define FONT_NORMAL FONT_8x8
@@ -140,12 +144,15 @@ enum {
   ANGLE_FLIPY
 };
 
+#ifndef __BB_RECT__
+#define __BB_RECT__
 typedef struct {
     int x; 
     int y;
     int w;
     int h;
-} BB_RECT; 
+} BB_RECT;
+#endif // __BB_RECT__
 
 typedef struct obdstruct
 {
